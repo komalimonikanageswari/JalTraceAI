@@ -1,0 +1,10 @@
+services:
+  jaltrace-ai:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env.example
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

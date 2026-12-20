@@ -1,17 +1,3 @@
-# \# JalTrace AI – Phase 2
-
-# 
-
-# \## 🚀 Live Application
-
-# 
-
-# https://jaltraceai.streamlit.app/
-
-# 
-
-# \## GitHub Repository
-
 # 
 
 # https://github.com/komalimonikanageswari/JalTraceAI
